@@ -4,8 +4,11 @@ This project is a GenAI-based agentic system. It provides a clean, conversationa
 
 This is not just a simple Text-to-SQL bot. It is an agentic system architected with a "brain" that can orchestrate multiple tools. It intelligently routes user requests to either its specialized SQL-generation tool or its general knowledge tool, allowing it to answer complex data questions and have natural, contextual conversations.
 
+Link to the demonstration video:
+https://drive.google.com/file/d/1pgybm9Fh7LHZBww6SQRZlys5VAUvr3fx/view?usp=sharing
 
 ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ 
+
 Core Features:
 
 -Advanced Text-to-SQL: Ask complex, natural language questions (e.g., "What was the total revenue in 2017, broken down by quarter?") and get back a synthesized answer.
@@ -24,6 +27,7 @@ Core Features:
 
 
 ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------
+
 Tech Stack:
 
 -Language: Python
@@ -38,6 +42,7 @@ Tech Stack:
 
 
 ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------
+
 Architecture: A Two-Step Agentic System
 
 This project's depth comes from its two-agent architecture, which separates "thinking" from "doing".
@@ -63,6 +68,7 @@ This separation of concerns makes the system far more accurate and scalable than
 
 
 ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ * ------ 
+
 How to Run This Project
 
 1. Prerequisites
